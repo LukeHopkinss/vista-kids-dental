@@ -42,15 +42,17 @@ export default function Page() {
         We may use or disclose Personal Information in any of the following limited circumstances: We have your consent. 
         We need to enforce our Terms of Service. We provide such information to trusted businesses or persons for the sole purpose of processing Personal Information on our behalf or providing the Messaging Service to you. 
         When this is done, it is subject to agreements that oblige those parties to process such information only on our instructions and in compliance with this Policy and appropriate confidentiality and security measures. 
-        If the third party fails to comply with our terms, Vista Kids Dental is not accountable in any way for any liability or reimbursement. We provide Personal Information to a company controlled by, or under common control with, Vista Kids Dental for any purpose permitted by this Policy. 
+        If the third party fails to comply with our terms, Vista Kids Dental is not accountable in any way for any liability or reimbursement.
+        We will not share or sell your opt-in to an SMS campaign with any third party for purposes unrelated to providing you with the services of that campaign. 
+        We may share your Personal Data, including your SMS opt-in or consent status, with third parties that help us provide our messaging services, including but not limited to platform providers, phone companies, and any other vendors who assist us in the delivery of text messages.
+        We provide Personal Information to a company controlled by, or under common control with, Vista Kids Dental for any purpose permitted by this Policy. 
         We transfer Personal Information about you if a Vista Kids Dental is, or its assets are, acquired by or merged with another company. 
         We believe disclosure of Personal Information is necessary or appropriate to: (i) comply with applicable law and legal processes; (ii) respond to requests from public and government authorities, including public and government authorities outside your country of residence; (iii) enforce a contract with us; 
         (iv) protect our rights, privacy, safety, or property, and/or that of our affiliates, you or others; and (v) allow us to pursue available remedies or limit the damages that we may sustain. From time to time, we may share aggregate or de-identified information about use of the Messaging Service and such aggregated or de-identified information may be shared with any third party, including advertisers, promotional partners, and sponsors.
       </p>
 
-      <p>
-        <strong>No mobile information will be shared with third parties/affiliates for marketing/promotional purposes. 
-            All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.</strong>
+      <p> 
+            <strong>All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.</strong>
       </p>
 
       <h2>Protection of Information</h2>

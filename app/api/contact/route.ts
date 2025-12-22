@@ -9,7 +9,9 @@ export async function POST(req: Request) {
   }
 
   const name = String(form.get("name") || "");
-  const phone = String(form.get("phone") || "");
+  const smsOptIn = form.get("smsOptIn") === "yes";
+  const phoneRaw = String(form.get("phone") || "").trim();
+  const phone = smsOptIn ? phoneRaw : "";
   const email = String(form.get("email") || "");
   const message = String(form.get("message") || "");
 

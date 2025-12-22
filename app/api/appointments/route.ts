@@ -13,7 +13,9 @@ export async function POST(req: Request) {
   // YOUR INFO
   const firstName = String(form.get("firstName") || "");
   const lastName = String(form.get("lastName") || "");
-  const phone = String(form.get("phone") || "");
+  const smsOptIn = form.get("smsOptIn") === "yes";
+  const phoneRaw = String(form.get("phone") || "").trim();
+  const phone = smsOptIn ? phoneRaw : "";
   const email = String(form.get("email") || "");
 
   const address1 = String(form.get("address1") || "");
