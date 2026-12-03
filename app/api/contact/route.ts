@@ -1,8 +1,12 @@
 // app/api/contact/route.ts
 import { NextResponse } from "next/server";
 import { sendContactEmails } from "@/lib/email";
+import { limitFormSubmission } from "@/lib/formRateLimit";
 
 export async function POST(req: Request) {
+  const limit = await limitFormSubmission(req, "contact");
+  if (limit) return limit;
+
   const form = await req.formData();
   if (form.get("nickname")) {
     return NextResponse.redirect(new URL("/contact", req.url), { status: 303 });

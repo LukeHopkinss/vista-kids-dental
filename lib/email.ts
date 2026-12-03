@@ -135,7 +135,7 @@ export async function sendAppointmentEmails(payload: {
   const userHtml = `
     <div style="font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial">
       <p>Hi ${p.firstName || "there"},</p>
-      <p>Thanks for requesting an appointment with ${SITE}. Our team will contact you by phone to confirm availability.</p>
+      <p>Thanks for requesting an appointment with ${SITE}. Our team will contact you to confirm availability.</p>
       ${(p.preferredDate || days || p.preferredTime || p.reason) ? `
       <p><b>Your preferences:</b><br/>
         ${[

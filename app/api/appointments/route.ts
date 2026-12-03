@@ -1,8 +1,12 @@
 // app/api/appointments/route.ts
 import { NextResponse } from "next/server";
 import { sendAppointmentEmails } from "@/lib/email";
+import { limitFormSubmission } from "@/lib/formRateLimit";
 
 export async function POST(req: Request) {
+  const limit = await limitFormSubmission(req, "appointments");
+  if (limit) return limit;
+
   const form = await req.formData();
 
   // spam honeypot
@@ -38,7 +42,7 @@ export async function POST(req: Request) {
   const comments = String(form.get("comments") || "");
 
   // very light validation
-  if (!firstName || !lastName || !phone || !email) {
+  if (!firstName || !lastName || !email || (smsOptIn && !phone)) {
     return NextResponse.redirect(new URL("/appointments", req.url), { status: 303 });
   }
 

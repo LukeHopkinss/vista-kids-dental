@@ -30,18 +30,16 @@ export default function AppointmentsClient() {
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2">
-            <label className="grid gap-1">
-            <div className="flex items-center justify-between">
-              <span className="text-sm">Phone</span>
-
-              <label className="inline-flex items-center gap-2 text-xs text-slate-600">
-                <input type="checkbox" name="smsOptIn" value="yes" checked={smsOptIn} onChange={(e) => setSmsOptIn(e.target.checked)} />
-                <span>Sign up for texts!</span>
-              </label>
+            <div className="grid gap-1">
+              <div className="flex items-center justify-between">
+                <label htmlFor="appointment-phone" className="text-sm">Phone for text messages{smsOptIn && "*"}</label>
+                <label className="inline-flex items-center gap-2 text-xs text-slate-600">
+                  <input type="checkbox" name="smsOptIn" value="yes" checked={smsOptIn} onChange={(e) => setSmsOptIn(e.target.checked)} />
+                  <span>Sign up for texts!</span>
+                </label>
+              </div>
+              <input id="appointment-phone" type="tel" name="phone" disabled={!smsOptIn} required={smsOptIn} className="rounded-md border px-3 py-2 disabled:bg-slate-300 disabled:cursor-not-allowed" />
             </div>
-
-            <input type="tel" name="phone" disabled={!smsOptIn} className="rounded-md border px-3 py-2 disabled:bg-slate-300 disabled:cursor-not-allowed" />
-          </label>
             <label className="grid gap-1">
               <span className="text-sm">Email*</span>
               <input type="email" name="email" required className="rounded-md border px-3 py-2" />
